@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|d:\\proyectos\\cinefunal.ultimo\\cinefunal.ultimo\\cinefunal\\cinefunal\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\personalplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\personalplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmcartelera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmcartelera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmgeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmgeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmcartelera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmcartelera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\personalplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\personalplantilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmgeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmgeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\cinefunal\\frmalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7458B2DA-8F77-4EB1-A228-E5F3F4BB0727}|CineFUNAL\\CineFUNAL.csproj|solutionrelative:cinefunal\\frmalmacen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonalPlantilla.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\PersonalPlantilla.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\PersonalPlantilla.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\PersonalPlantilla.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CineFUNAL\\PersonalPlantilla.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.696Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAlmacen.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmAlmacen.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\frmAlmacen.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmAlmacen.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CineFUNAL\\frmAlmacen.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.824Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmUsuario.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\frmUsuario.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CineFUNAL\\frmUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.856Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmGeneral.cs",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmGeneral.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\frmGeneral.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmGeneral.cs",
+              "RelativeToolTip": "CineFUNAL\\frmGeneral.cs",
+              "ViewState": "AgIAAPsBAAAAAAAAAADwvwMCAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCartelera.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\FrmCartelera.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\FrmCartelera.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\FrmCartelera.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CineFUNAL\\FrmCartelera.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.856Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmCartelera.cs",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\FrmCartelera.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\FrmCartelera.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\FrmCartelera.cs",
+              "RelativeToolTip": "CineFUNAL\\FrmCartelera.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAUwFcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PersonalPlantilla.cs",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\PersonalPlantilla.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\PersonalPlantilla.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\PersonalPlantilla.cs",
+              "RelativeToolTip": "CineFUNAL\\PersonalPlantilla.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwCEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmUsuario.cs",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmUsuario.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\frmUsuario.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmUsuario.cs",
+              "RelativeToolTip": "CineFUNAL\\frmUsuario.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAlwGoAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-02-19T03:16:11.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmGeneral.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmGeneral.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\frmGeneral.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmGeneral.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CineFUNAL\\frmGeneral.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.871Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAlmacen.cs",
+              "DocumentMoniker": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmAlmacen.cs",
+              "RelativeDocumentMoniker": "CineFUNAL\\frmAlmacen.cs",
+              "ToolTip": "D:\\Proyectos\\CineFUNAL.ultimo\\CineFUNAL.ultimo\\CineFUNAL\\CineFUNAL\\frmAlmacen.cs",
+              "RelativeToolTip": "CineFUNAL\\frmAlmacen.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAjwC8BAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T03:16:11.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
